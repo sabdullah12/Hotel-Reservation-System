@@ -1,0 +1,138 @@
+Aug 10, 2025 12:15:55 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 1
+Aug 10, 2025 12:15:59 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:15:59 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:17:18 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 2
+Aug 10, 2025 12:17:20 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:17:20 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:18:45 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 3
+Aug 10, 2025 12:18:47 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:18:47 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:21:34 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 4
+Aug 10, 2025 12:21:35 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:21:35 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:23:13 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 5
+Aug 10, 2025 12:23:14 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:23:14 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:25:15 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 6
+Aug 10, 2025 12:25:16 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:25:16 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:27:14 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 7
+Aug 10, 2025 12:27:15 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:27:15 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 12:29:17 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 8
+Aug 10, 2025 12:29:19 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 12:29:19 A.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 2:21:13 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 9
+Aug 10, 2025 2:21:30 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 2:21:30 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Main Menu.
+Aug 10, 2025 3:18:08 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 10
+Aug 10, 2025 3:18:09 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 3:18:09 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Main Menu.
+Aug 10, 2025 3:19:28 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 10
+Aug 10, 2025 3:19:30 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 3:19:30 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Modify Reservation screen.
+Aug 10, 2025 3:33:37 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 11
+Aug 10, 2025 3:33:38 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 3:33:38 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 3:33:57 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 11
+Aug 10, 2025 3:33:59 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 3:33:59 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Modify Reservation screen.
+Aug 10, 2025 3:35:50 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 12
+Aug 10, 2025 3:35:51 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 3:35:51 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 7:44:12 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 13
+Aug 10, 2025 7:44:29 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 7:44:29 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Main Menu.
+Aug 10, 2025 7:46:34 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 13
+Aug 10, 2025 7:46:35 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 7:46:35 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Modify Reservation screen.
+Aug 10, 2025 7:47:21 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 13
+Aug 10, 2025 7:47:22 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 7:47:22 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Modify Reservation screen.
+Aug 10, 2025 7:57:29 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 13
+Aug 10, 2025 7:57:30 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 7:57:30 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Modify Reservation screen.
+Aug 10, 2025 8:02:40 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 14
+Aug 10, 2025 8:03:00 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 8:03:00 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Main Menu.
+Aug 10, 2025 8:16:24 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 15
+Aug 10, 2025 8:16:48 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 8:16:48 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Main Menu.
+Aug 10, 2025 8:18:25 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 15
+Aug 10, 2025 8:18:27 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 8:18:27 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Modify Reservation screen.
+Aug 10, 2025 8:24:57 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 16
+Aug 10, 2025 8:24:58 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 8:24:58 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.
+Aug 10, 2025 8:31:44 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController initialize
+INFO: Loaded assigned rooms for reservation ID: 17
+Aug 10, 2025 8:31:45 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Session data cleared after booking confirmation exit.
+Aug 10, 2025 8:31:45 P.M. ca.senecacollege.application.controller.guest.BookingConfirmationController handleExit
+INFO: Navigating back to Admin Menu.

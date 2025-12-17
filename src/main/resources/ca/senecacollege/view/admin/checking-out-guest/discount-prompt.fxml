@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.admin.DiscountPromptController"
+      alignment="CENTER" spacing="15"
+      prefHeight="226.0" prefWidth="484.0">
+
+
+    <Label text="Apply Discount">
+        <font><Font name="Arial Bold" size="20.0"/></font>
+    </Label>
+
+
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="Discount %"/>
+        <TextField fx:id="discountField"
+                   prefHeight="25.0" prefWidth="88.0"
+                   promptText="e.g. 10"/>
+    </HBox>
+
+
+    <HBox alignment="CENTER" spacing="20">
+        <Button text="Submit" onAction="#onSubmit"/>
+        <Button text="Cancel" onAction="#onCancel"/>
+    </HBox>
+
+
+    <Label text="Leave blank or 0 for no discount."/>
+
+</VBox>

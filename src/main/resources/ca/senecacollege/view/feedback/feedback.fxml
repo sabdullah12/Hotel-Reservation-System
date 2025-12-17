@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="525.0" prefWidth="600.0" spacing="10" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ca.senecacollege.application.controller.feedback.FeedbackController">
+
+    <Label text="Feedback">
+        <font><Font name="Arial Bold" size="25.0" /></font>
+    </Label>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="Name" />
+        <TextField fx:id="nameField" editable="false" prefWidth="256">
+         <HBox.margin>
+            <Insets right="30.0" />
+         </HBox.margin></TextField>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="Phone Number" />
+        <TextField fx:id="phoneField" editable="false" prefWidth="256">
+         <HBox.margin>
+            <Insets right="77.0" />
+         </HBox.margin></TextField>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="Reservation ID" />
+        <TextField fx:id="reservationIdField" editable="false" prefWidth="256">
+         <HBox.margin>
+            <Insets right="76.0" />
+         </HBox.margin></TextField>
+    </HBox>
+
+    <Label text="Comments" />
+    <TextArea fx:id="commentsArea" prefHeight="150" prefWidth="320" wrapText="true" />
+
+    <Label text="Ratings" />
+    <HBox alignment="CENTER" spacing="15">
+
+        <RadioButton fx:id="r1" text="1" />
+        <RadioButton fx:id="r2" text="2" />
+        <RadioButton fx:id="r3" text="3" />
+        <RadioButton fx:id="r4" text="4" />
+        <RadioButton fx:id="r5" text="5" />
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="20">
+        <padding>
+            <Insets bottom="10" left="10" right="10" top="10" />
+        </padding>
+        <Button onAction="#onGoBack" text="Back" />
+        <Button onAction="#onSubmit" text="Submit" />
+        <Button onAction="#onExit" text="Exit" />
+    </HBox>
+
+    <padding>
+        <Insets bottom="12" left="12" right="12" top="12" />
+    </padding>
+</VBox>

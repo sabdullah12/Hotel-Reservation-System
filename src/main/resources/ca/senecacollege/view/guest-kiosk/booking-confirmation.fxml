@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.guest.BookingConfirmationController"
+      alignment="CENTER" spacing="20"
+      prefHeight="484.0" prefWidth="695.0">
+
+    <Label text="Booking Confirmed!">
+        <font><Font name="Arial Bold" size="30.0"/></font>
+    </Label>
+
+    <Label text="Your Room Number is:">
+        <font><Font name="Arial Bold" size="30.0"/></font>
+    </Label>
+
+
+    <ScrollPane prefHeight="200.0" prefWidth="400.0" fitToWidth="true" hbarPolicy="NEVER">
+        <content>
+            <VBox alignment="CENTER" spacing="0">
+                <Label fx:id="roomNumberLabel"
+                       alignment="CENTER"
+                       textAlignment="CENTER"
+                       wrapText="true"
+                       maxWidth="400"
+                       style="-fx-font-family: 'monospaced'; -fx-font-size: 14px;"/>
+            </VBox>
+        </content>
+    </ScrollPane>
+
+    <Label text="Please head to the front desk for billing details">
+        <font><Font name="Arial Bold" size="30.0"/></font>
+    </Label>
+
+    <Button fx:id="exitButton" text="Exit" onAction="#handleExit"/>
+</VBox>

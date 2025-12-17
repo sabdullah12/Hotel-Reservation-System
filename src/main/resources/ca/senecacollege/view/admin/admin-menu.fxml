@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ca.senecacollege.application.controller.admin.AdminMenuController"
+      alignment="CENTER" spacing="20"
+      prefHeight="470.0" prefWidth="600.0">
+
+
+   <Label text="Admin Menu">
+      <font>
+         <Font name="Arial Bold" size="30.0"/>
+      </font>
+   </Label>
+
+
+   <Button text="Search For Reservation" prefHeight="66.0" prefWidth="298.0"
+           onAction="#onSearchReservationClick">
+      <font><Font name="System Bold" size="24.0"/></font>
+   </Button>
+
+   <Button text="Add Reservation" prefHeight="66.0" prefWidth="298.0"
+           onAction="#onAddReservationClick">
+      <font><Font name="System Bold" size="24.0"/></font>
+   </Button>
+
+   <Button text="Modify Reservation" prefHeight="66.0" prefWidth="298.0"
+           onAction="#onModifyReservationClick">
+      <font><Font name="System Bold" size="24.0"/></font>
+   </Button>
+
+   <Button text="Cancel Reservation" prefHeight="66.0" prefWidth="298.0"
+           onAction="#onCancelReservationClick">
+      <font><Font name="System Bold" size="24.0"/></font>
+   </Button>
+
+
+   <Button text="Exit" onAction="#onExitClick" prefWidth="100.0" style="-fx-font-size: 16px;"/>
+
+</VBox>

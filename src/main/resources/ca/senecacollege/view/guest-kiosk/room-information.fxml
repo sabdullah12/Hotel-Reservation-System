@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="ca.senecacollege.application.controller.guest.RoomInformationController"
+            prefWidth="900" prefHeight="560">
+
+    <center>
+        <VBox alignment="CENTER" spacing="24">
+            <children>
+
+                <Label text="Room Information">
+                    <font><Font name="Arial Bold" size="25"/></font>
+                </Label>
+
+
+                <GridPane hgap="16" vgap="12" alignment="CENTER">
+                    <columnConstraints>
+                        <ColumnConstraints halignment="RIGHT" minWidth="140"/>
+                        <ColumnConstraints halignment="LEFT"  minWidth="180" prefWidth="220"/>
+                    </columnConstraints>
+
+                    <children>
+                        <Label text="Single Room"  GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                        <Spinner fx:id="singleSpinner"
+                                 prefWidth="140"
+                                 GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                        <Label text="Double Room"  GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                        <Spinner fx:id="doubleSpinner"
+                                 prefWidth="140"
+                                 GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                        <Label text="Deluxe Room"  GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                        <Spinner fx:id="deluxeSpinner"
+                                 prefWidth="140"
+                                 GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+                        <Label text="Pent House"   GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                        <Spinner fx:id="penthouseSpinner"
+                                 prefWidth="140"
+                                 GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                    </children>
+                </GridPane>
+
+
+                <HBox spacing="12" alignment="CENTER">
+                    <children>
+                        <Button text="Continue" onAction="#onContinueClick"/>
+                        <Button text="Go Back"  onAction="#onGoBackClick"/>
+                        <Button text="Rules"    onAction="#onRulesClick"/>
+                        <Button text="Exit"     onAction="#onExitClick"/>
+                    </children>
+                </HBox>
+
+            </children>
+
+            <padding>
+                <Insets top="10" right="24" bottom="10" left="24"/>
+            </padding>
+        </VBox>
+    </center>
+
+</BorderPane>
